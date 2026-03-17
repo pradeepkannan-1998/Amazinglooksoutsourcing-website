@@ -1,0 +1,161 @@
+.footer {
+  position: relative;
+  top: auto;
+  background-color: #000;
+  color: #fff;
+  padding: -10px -20px;
+  font-family: 'Preahvihear', sans-serif;
+  margin-top: 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 10px;
+  margin-left: 60px;
+}
+
+.footer-section h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #00bfff;
+}
+
+.address .icon {
+  margin-right: 10px;
+  color: #00bfff;
+}
+
+.awards .award-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.awards .award-item img {
+  width: 50px;
+  margin-right: 15px;
+  border-radius: 8px;
+}
+
+.awards .award-item span {
+  color: #ccc;
+  font-size: 16px;
+}
+
+.awards .award-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px #00bfff;
+}
+
+.social-icons a {
+  margin-right: 15px;
+  font-size: 22px;
+  color: #fff;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00bfff;
+  transform: scale(1.3);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.footer-bottom hr {
+  border: 0.5px solid #444;
+  margin-bottom: 15px;
+}
+
+.top-btn {
+  background-color: #00bfff;
+  color: #000;
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  margin-bottom: 10px;
+}
+
+.top-btn:hover {
+  background-color: #fff;
+  color: #00bfff;
+  transform: scale(1.1);
+  box-shadow: 0 0 12px #00bfff;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  color: #aaa;
+}
+/* === MOBILE: Max 767px === */
+@media only screen and (max-width: 767px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .services {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .enquiry-form {
+    width: 90%;
+    margin: auto;
+  }
+
+  .before-after-slider img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* === TABLET: 768px to 1024px === */
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+  .hero-section {
+    padding: 30px 50px;
+  }
+
+  .services {
+    padding: 30px 50px;
+  }
+
+  .footer {
+    padding: 30px 40px;
+  }
+
+  .enquiry-form {
+    width: 80%;
+  }
+}
+
+/* === PC: Min 1025px (default styles already apply) === */

@@ -1,0 +1,162 @@
+.header {
+  background-color: #001f4d; /* dark blue */
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-buttons button {
+  background: transparent;
+  color: white;
+  border: 2px solid transparent;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-buttons button::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: #0040ff; /* hover background */
+  z-index: 0;
+  transition: 0.4s ease;
+}
+
+.nav-buttons button:hover::before {
+  width: 100%;
+}
+
+.nav-buttons button span {
+  position: relative;
+  z-index: 1;
+}
+
+.nav-buttons a {
+  cursor: pointer;
+  text-decoration: none;
+  padding: 10px 15px;
+  color: #f1e8e8;
+  transition: 0.3s;
+}
+
+.nav-buttons a:hover {
+  color: #007bff;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-buttons a {
+  position: relative;
+  padding: 10px 18px;
+  color: #f2f1f5;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: color 0.3s ease;
+  z-index: 0;
+}
+
+.nav-buttons a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 100%;
+  background: white; /* light blue fill */
+  z-index: -1;
+  transition: width 0.3s ease;
+  border-radius: 8px;
+}
+
+.nav-buttons a:hover::before {
+  width: 100%;
+}
+
+.nav-buttons a:hover {
+  color: #007bff; /* darken on hover */
+}
+/* === MOBILE: Max 767px === */
+@media only screen and (max-width: 767px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .services {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .enquiry-form {
+    width: 90%;
+    margin: auto;
+  }
+
+  .before-after-slider img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* === TABLET: 768px to 1024px === */
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+  .hero-section {
+    padding: 30px 50px;
+  }
+
+  .services {
+    padding: 30px 50px;
+  }
+
+  .footer {
+    padding: 30px 40px;
+  }
+
+  .enquiry-form {
+    width: 80%;
+  }
+}
+
+/* === PC: Min 1025px (default styles already apply) === */
